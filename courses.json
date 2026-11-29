@@ -36,7 +36,7 @@
  "courses": [
   {
    "id": "samd-hplc",
-   "title": "Phát triển phương pháp HPLC có phần mềm hỗ trợ",
+   "title": "Phát triển phương pháp HPLC với sự hỗ trợ của phần mềm",
    "file": "samd-hplc.html",
    "sect": "Sắc ký lỏng",
    "rank": "tuyet_ky",
@@ -78,7 +78,7 @@
    "lessons": 10,
    "questions": 154,
    "source": "Fekete & Molnár (chủ biên), Software-Assisted Method Development in High Performance Liquid Chromatography, World Scientific, 2019",
-   "updated": "2026-11-29",
+   "updated": "2026-11-30",
    "demo": false
   }
  ]
