@@ -33,5 +33,53 @@
   "Các ấn phẩm và chương trình đào tạo của EDQM",
   "Chemometrics"
  ],
- "courses": []
+ "courses": [
+  {
+   "id": "samd-hplc",
+   "title": "Phát triển phương pháp HPLC có phần mềm hỗ trợ",
+   "file": "samd-hplc.html",
+   "sect": "Sắc ký lỏng",
+   "rank": "tuyet_ky",
+   "max_thanh": 20,
+   "gates": [
+    {
+     "id": "ai-1",
+     "n": 20
+    },
+    {
+     "id": "ai-2",
+     "n": 20
+    },
+    {
+     "id": "ai-3",
+     "n": 19
+    },
+    {
+     "id": "ai-4",
+     "n": 19
+    },
+    {
+     "id": "ai-5",
+     "n": 19
+    },
+    {
+     "id": "ai-6",
+     "n": 19
+    },
+    {
+     "id": "ai-7",
+     "n": 19
+    },
+    {
+     "id": "ai-8",
+     "n": 19
+    }
+   ],
+   "lessons": 10,
+   "questions": 154,
+   "source": "Fekete & Molnár (chủ biên), Software-Assisted Method Development in High Performance Liquid Chromatography, World Scientific, 2019",
+   "updated": "2026-11-29",
+   "demo": false
+  }
+ ]
 }
