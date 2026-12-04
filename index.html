@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <!-- Hàng rào của trình duyệt: trang chỉ được gọi tới nơi ghi điểm (Google Apps Script) và chính thư mục của nó; không tải mã, ảnh, phông chữ từ nơi khác. Địa chỉ 127.0.0.1/localhost chỉ dùng khi chạy bài kiểm tra. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com http://127.0.0.1:* http://localhost:*; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https://script.google.com https://script.googleusercontent.com http://127.0.0.1:* http://localhost:*; manifest-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tàng Kinh Các</title>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
 <style>
 :root{--navy:#003A4F;--navy2:#0b5470;--gold:#CDC717;--teal:#E6F0F4;--bg:#F8F9FA;--total:#FCFBE6;--line:#E2E8F0;--ink:#14232b;--muted:#5d707a;--card:#fff;--ok:#17704a;--okbg:#e7f4ed;--bad:#b3261e;--warnbg:#f6f5d6;--warnline:#e6e39a;--head:Arimo,Arial,"Helvetica Neue",sans-serif;
   --heading:#003A4F;--link:#003A4F;--line2:#C8D3DA;--on-gold:#003A4F;--fill:#003A4F;--seal2:#D5DCE0;--seal3:#E9C9A8;--seal3ink:#5a2d0c;--demoline:#b7870b;--demoink:#5a4300;color-scheme:light}
