@@ -162,6 +162,49 @@
    "source": "Shargel & Kanfer (chủ biên), Generic Drug Product Development: Solid Oral Dosage Forms, ấn bản 2, CRC Press, 2014",
    "updated": "2026-12-27",
    "demo": false
+  },
+  {
+   "id": "chuan-bi-mau",
+   "title": "Chuẩn bị mẫu cho các dạng bào chế",
+   "file": "chuan-bi-mau.html",
+   "sect": "Xử lý mẫu",
+   "rank": "tuyet_ky",
+   "max_thanh": 20,
+   "gates": [
+    {
+     "id": "ai-1",
+     "n": 20
+    },
+    {
+     "id": "ai-2",
+     "n": 20
+    },
+    {
+     "id": "ai-3",
+     "n": 20
+    },
+    {
+     "id": "ai-4",
+     "n": 20
+    },
+    {
+     "id": "ai-5",
+     "n": 20
+    },
+    {
+     "id": "ai-6",
+     "n": 20
+    },
+    {
+     "id": "ai-7",
+     "n": 20
+    }
+   ],
+   "lessons": 12,
+   "questions": 140,
+   "source": "Nickerson (chủ biên), Sample Preparation of Pharmaceutical Dosage Forms: Challenges and Strategies for Sample Preparation and Extraction, Springer/AAPS, 2011",
+   "updated": "2026-12-27",
+   "demo": false
   }
  ]
 }
