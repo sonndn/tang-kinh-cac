@@ -119,6 +119,49 @@
    "source": "Smoluch, Grasso, Suder & Silberring (chủ biên), Mass Spectrometry: An Applied Approach, ấn bản 2, Wiley, 2019",
    "updated": "2026-12-24",
    "demo": false
+  },
+  {
+   "id": "generic-ran-uong",
+   "title": "Phát triển thuốc generic dạng rắn uống",
+   "file": "generic-ran-uong.html",
+   "sect": "Kiến thức chung",
+   "rank": "vo_cong",
+   "max_thanh": 10,
+   "gates": [
+    {
+     "id": "ai-1",
+     "n": 21
+    },
+    {
+     "id": "ai-2",
+     "n": 21
+    },
+    {
+     "id": "ai-3",
+     "n": 21
+    },
+    {
+     "id": "ai-4",
+     "n": 21
+    },
+    {
+     "id": "ai-5",
+     "n": 21
+    },
+    {
+     "id": "ai-6",
+     "n": 21
+    },
+    {
+     "id": "ai-7",
+     "n": 20
+    }
+   ],
+   "lessons": 12,
+   "questions": 146,
+   "source": "Shargel & Kanfer (chủ biên), Generic Drug Product Development: Solid Oral Dosage Forms, ấn bản 2, CRC Press, 2014",
+   "updated": "2026-12-27",
+   "demo": false
   }
  ]
 }
