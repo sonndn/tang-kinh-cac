@@ -205,6 +205,53 @@
    "source": "Nickerson (chủ biên), Sample Preparation of Pharmaceutical Dosage Forms: Challenges and Strategies for Sample Preparation and Extraction, Springer/AAPS, 2011",
    "updated": "2026-12-27",
    "demo": false
+  },
+  {
+   "id": "tieu-chuan-chat-luong",
+   "title": "Tiêu chuẩn chất lượng và thẩm định phương pháp cho thuốc phân tử nhỏ",
+   "file": "tieu-chuan-chat-luong.html",
+   "sect": "Kiến thức chung",
+   "rank": "tuyet_ky",
+   "max_thanh": 20,
+   "gates": [
+    {
+     "id": "ai-1",
+     "n": 21
+    },
+    {
+     "id": "ai-2",
+     "n": 21
+    },
+    {
+     "id": "ai-3",
+     "n": 21
+    },
+    {
+     "id": "ai-4",
+     "n": 21
+    },
+    {
+     "id": "ai-5",
+     "n": 21
+    },
+    {
+     "id": "ai-6",
+     "n": 21
+    },
+    {
+     "id": "ai-7",
+     "n": 21
+    },
+    {
+     "id": "ai-8",
+     "n": 21
+    }
+   ],
+   "lessons": 12,
+   "questions": 168,
+   "source": "Riley & Nguyen (chủ biên), Specification of Drug Substances and Products: Development and Validation of Analytical Methods, ấn bản 3, Elsevier, ©2025",
+   "updated": "2026-12-27",
+   "demo": false
   }
  ]
 }
