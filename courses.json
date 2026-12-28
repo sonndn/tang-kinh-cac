@@ -342,6 +342,53 @@
    "source": "Ermer & Nethercote (chủ biên), Method Validation in Pharmaceutical Analysis: A Guide to Best Practice, ấn bản 3, Wiley-VCH, 2025",
    "updated": "2026-12-28",
    "demo": false
+  },
+  {
+   "id": "hoa-hoc-phan-huy-thuoc",
+   "title": "Hoá học phân huỷ thuốc cho người làm phân tích",
+   "file": "hoa-hoc-phan-huy-thuoc.html",
+   "sect": "Nghiên cứu phân hủy",
+   "rank": "tuyet_ky",
+   "max_thanh": 20,
+   "gates": [
+    {
+     "id": "ai-1",
+     "n": 20
+    },
+    {
+     "id": "ai-2",
+     "n": 20
+    },
+    {
+     "id": "ai-3",
+     "n": 20
+    },
+    {
+     "id": "ai-4",
+     "n": 20
+    },
+    {
+     "id": "ai-5",
+     "n": 19
+    },
+    {
+     "id": "ai-6",
+     "n": 19
+    },
+    {
+     "id": "ai-7",
+     "n": 19
+    },
+    {
+     "id": "ai-8",
+     "n": 19
+    }
+   ],
+   "lessons": 12,
+   "questions": 156,
+   "source": "Min Li, Organic Chemistry of Drug Degradation, RSC Drug Discovery Series No. 29, Royal Society of Chemistry, 2012; Valgimigli và cộng sự, 3-Pyridinols and 5-pyrimidinols: Tailor-made for use in synergistic radical-trapping co-antioxidant systems, Beilstein Journal of Organic Chemistry, 2013; ChEMBL, cơ sở dữ liệu hợp chất có hoạt tính sinh học của EMBL-EBI",
+   "updated": "2026-12-28",
+   "demo": false
   }
  ]
 }
