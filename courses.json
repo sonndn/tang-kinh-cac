@@ -252,6 +252,49 @@
    "source": "Riley & Nguyen (chủ biên), Specification of Drug Substances and Products: Development and Validation of Analytical Methods, ấn bản 3, Elsevier, ©2025",
    "updated": "2026-12-27",
    "demo": false
+  },
+  {
+   "id": "phan-huy-cuong-buc",
+   "title": "Nghiên cứu phân huỷ cưỡng bức: dự đoán sự phân huỷ của thuốc",
+   "file": "phan-huy-cuong-buc.html",
+   "sect": "Nghiên cứu phân hủy",
+   "rank": "tuyet_ky",
+   "max_thanh": 20,
+   "gates": [
+    {
+     "id": "ai-1",
+     "n": 21
+    },
+    {
+     "id": "ai-2",
+     "n": 21
+    },
+    {
+     "id": "ai-3",
+     "n": 21
+    },
+    {
+     "id": "ai-4",
+     "n": 21
+    },
+    {
+     "id": "ai-5",
+     "n": 21
+    },
+    {
+     "id": "ai-6",
+     "n": 20
+    },
+    {
+     "id": "ai-7",
+     "n": 20
+    }
+   ],
+   "lessons": 12,
+   "questions": 145,
+   "source": "Baertschi, Alsante & Reed (chủ biên), Pharmaceutical Stress Testing: Predicting Drug Degradation, ấn bản 2, Informa Healthcare, 2011",
+   "updated": "2026-12-28",
+   "demo": false
   }
  ]
 }
