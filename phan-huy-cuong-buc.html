@@ -164,7 +164,7 @@ h2.sec{font-size:28px;line-height:1.25;margin:6px 0 10px;padding-left:14px;borde
 .tbl{margin:18px 0}
 .tbl .tablewrap{margin:0}
 .scroll-hint{display:none;margin:0 0 6px;font-size:13px;color:var(--muted)}
-.tbl.is-scroll .scroll-hint{display:block}
+.tbl.is-scroll .scroll-hint,.q-hotspot.is-scroll .scroll-hint{display:block}
 .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 table{border-collapse:collapse;width:100%;font-size:15px}
 /* bản 8 (người dùng chốt 29/11/2026): tiêu đề cột canh giữa; cột số và cột chữ ngắn canh giữa, không xuống dòng; cột chữ
@@ -257,7 +257,7 @@ a.ref{display:inline-block;font-size:12px;font-weight:700;line-height:1.45;paddi
 .roadmap .num{flex:none;width:30px;height:30px;border-radius:8px;background:var(--chip);color:var(--accent-ink);font-weight:700;font-size:14px;display:inline-flex;align-items:center;justify-content:center}
 .roadmap .done .num{background:var(--ok-ink);color:#fff}
 [data-theme=dark] .roadmap .done .num{color:#0e161d}
-.roadmap .rt{flex:1 1 0;min-width:min(calc(100% - 42px),6.5em)}
+.roadmap .rt{flex:1 1 6.5em;min-width:auto;max-width:calc(100% - 42px);overflow-wrap:break-word;text-align:left}   /* bản 9.5: rộng ít nhất bằng từ dài nhất, không đủ thì "Chưa học" xuống dòng; canh trái vì cột hẹp mà canh đều thì chữ giãn thưa */
 .roadmap .st{flex:none;margin-left:auto;font-size:13px;color:var(--muted)}
 .roadmap .done .st{color:var(--ok-ink);font-weight:700}
 .confirm{margin-top:12px;padding:12px 14px;border:1px solid var(--bad);border-radius:10px;background:var(--badbg)}
@@ -388,8 +388,8 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .opt-tf{flex:1 1 140px;width:auto;justify-content:center;align-items:center;font-weight:700;font-size:17px}
 .opt-key{flex:none;width:28px;height:28px;margin-top:-1px;border-radius:50%;border:1.5px solid var(--line-strong);display:inline-flex;align-items:center;justify-content:center;font-size:13.5px;font-weight:700;color:var(--muted)}
 .opt-multi .opt-key{border-radius:6px}
-.opt-txt{flex:1 1 0;min-width:min(calc(100% - 40px),7em)}   /* bản 9.3: chữ còn dưới 7em thì nhãn kết quả xuống dòng riêng, không ép ngắt từ (màn khoảng 320 px trở xuống) */
-.opt-tf .opt-txt{flex:0 0 auto;min-width:0}
+.opt-txt{flex:1 1 7em;min-width:auto;max-width:calc(100% - 40px);overflow-wrap:break-word}   /* bản 9.3: chữ còn dưới 7em thì nhãn kết quả xuống dòng riêng; bản 9.5: hoặc còn hẹp hơn từ dài nhất ("Diketopiperazine") cũng vậy, nên từ không bao giờ bị ngắt vì nhãn */
+.opt-tf .opt-txt{flex:0 0 auto;min-width:0;max-width:none}
 .opt-tf{flex-wrap:wrap;row-gap:4px}   /* bản 8.1 (03/12/2026): sau khi trả lời, nhãn đáp án không được ép chữ "Đúng"/"Sai" ngắt giữa từ (màn hẹp) */
 .opt.is-sel{background:var(--gold);border-color:var(--gold);color:#003A4F}
 .opt.is-sel .opt-key{background:#003A4F;border-color:#003A4F;color:#fff}
@@ -428,7 +428,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
 .oslot.is-right{border-color:var(--ok);background:var(--okbg)}
 .oslot.is-wrong{border-color:var(--bad);background:var(--badbg)}
 .okey{flex:none;width:28px;height:28px;border-radius:50%;background:var(--chip);color:var(--accent-ink);font-weight:700;font-size:13.5px;display:inline-flex;align-items:center;justify-content:center}
-.otxt{flex:1 1 0;min-width:min(calc(100% - 38px),7em)}
+.otxt{flex:1 1 7em;min-width:auto;max-width:calc(100% - 38px);overflow-wrap:break-word}
 .oslot .ph{flex:1 1 0;min-width:0}
 .cloze-text{font-size:17px;line-height:2;margin:0}
 .blank{display:inline-flex;align-items:center;min-height:44px;min-width:96px;max-width:100%;margin:4px 4px;padding:4px 12px;vertical-align:middle;border:1.5px dashed var(--navy2);border-radius:8px;background:var(--card);color:var(--ink);font-size:16px;line-height:1.3;text-align:left}
@@ -503,6 +503,9 @@ h3.sec-h{font-size:19px;line-height:1.35;margin:30px 0 8px;color:var(--heading)}
 /* phương trình (math.js): phân số tử trên mẫu dưới, căn có gạch ngang, ngoặc kéo cao; chữ đứng, phông Arimo */
 .mx{white-space:nowrap;font-style:normal}
 .mx.mx-wrap{white-space:normal}.mx-ch{white-space:nowrap}
+/* bản 9.5: phương trình dài trong câu hỏi không tràn màn hình rất hẹp */
+@media (max-width:340px){ .q-text .mx-wrap,.mq .mx-wrap{font-size:.84em} }
+@media (max-width:300px){ .q-text .mx-wrap,.mq .mx-wrap{font-size:.8em} }
 .nb{white-space:nowrap}
 .mx-display{display:inline-block;font-size:1.08em;line-height:1.35}
 .mx-o{margin:0 .22em}.mx-p{margin-right:.17em}.mx-f{margin-right:.14em}
@@ -2896,19 +2899,29 @@ footer.foot{max-width:1440px;margin:0 auto;padding:18px 24px 28px;border-top:1px
            (nút 44 px + khe 8 px); ưu tiên giữa vùng. Hình quá nhỏ mà vẫn chật thì cho cuộn ngang trong khung riêng. */
         var SEP = 52, RAD = 23;
         function aspect() { return img.naturalWidth ? img.naturalHeight / img.naturalWidth : ((fig._w && fig._h) ? fig._h / fig._w : 0.5); }
-        function layoutMarks() {
-          stage.style.minWidth = '';
-          var W = scroller.clientWidth - 4;
-          if (!(W > 0)) W = 600;
-          place(W);
-          var need = 0;
+        function canRong(W) {   /* bề rộng hình cần có để hai số gần nhau nhất cách ≥ SEP, tính theo vị trí vừa đặt */
+          var need = (2 * RAD + 4) / Math.max(aspect(), 0.03);
           for (var a = 0; a < marks.length; a++) for (var b = a + 1; b < marks.length; b++) {
             var dx = Math.abs(marks[a].__fx - marks[b].__fx), dy = Math.abs(marks[a].__fy - marks[b].__fy) * aspect();
             var far = Math.max(dx, dy);
             if (far * W < SEP) need = Math.max(need, far > 0 ? SEP / far : 1400);
           }
-          need = Math.max(need, (2 * RAD + 4) / Math.max(aspect(), 0.03));
-          if (need > W) { need = Math.min(1400, Math.ceil(need)); stage.style.minWidth = need + 'px'; place(need); }
+          return need;
+        }
+        function layoutMarks() {
+          stage.style.minWidth = '';
+          var W = scroller.clientWidth - 4;
+          if (!(W > 0)) W = 600;
+          place(W);
+          /* bản 9.5: nới từng nấc đến khi đủ. Số sát mép hình bị đẩy vào trong, nên sau lần nới đầu hai số cuối vẫn có thể sát nhau */
+          for (var k = 0; k < 12 && W < 1400; k++) {
+            var need = canRong(W);
+            if (need <= W) break;
+            W = Math.min(1400, Math.ceil(need));
+            stage.style.minWidth = W + 'px'; place(W);
+          }
+          /* hình rộng hơn khung: nhắc vuốt ngang, vì có thể có số nằm ngoài màn hình */
+          body.classList.toggle('is-scroll', scroller.clientWidth > 0 && W > scroller.clientWidth - 4);
         }
         function place(W) {
           var H = W * aspect();
@@ -2946,6 +2959,7 @@ footer.foot{max-width:1440px;margin:0 auto;padding:18px 24px 28px;border-top:1px
             if (w > 0 && w !== lastW) { lastW = w; (window.requestAnimationFrame || setTimeout)(layoutMarks); }
           }).observe(scroller);
         } else window.addEventListener('resize', layoutMarks);
+        body.appendChild(h('p', { 'class': 'scroll-hint', 'aria-hidden': 'true', text: 'Hình rộng: vuốt ngang để xem đủ các số →' }));
         body.appendChild(scroller);
         var capRow = h('div', { 'class': 'hs-foot' });
         if (fig.caption) { var fc = h('p', { 'class': 'hs-cap' }); fc.appendChild(fmt(fig.caption)); capRow.appendChild(fc); }
@@ -3021,10 +3035,10 @@ footer.foot{max-width:1440px;margin:0 auto;padding:18px 24px 28px;border-top:1px
       var wrap = h('section', { 'class': 'practice' });
       wrap.appendChild(h('div', { 'class': 'blk-head' }, [h('span', { 'class': 'blk-kicker', text: 'Tự kiểm tra nhanh · không tính điểm' }), block.title ? h('h3', { 'class': 'blk-title' }, fmt(block.title)) : null]));
       items.forEach(function (it, k) {
-        var holder = h('div', { 'class': 'pq' });
+        var holder = h('div', { 'class': 'pq' }), qc = null;
         function draw() {
           clear(holder);
-          var qc = questionCard(it, {
+          qc = questionCard(it, {
             counter: items.length > 1 ? 'Câu ' + (k + 1) + '/' + items.length : null,
             onAnswer: function () {
               var again = h('button', { type: 'button', 'class': 'btn ghost', text: 'Làm lại câu này' });
@@ -3035,6 +3049,8 @@ footer.foot{max-width:1440px;margin:0 auto;padding:18px 24px 28px;border-top:1px
           holder.appendChild(qc.el);
         }
         draw();
+        /* bản 9.5: móc cho bộ kiểm – làm lại câu này từ đầu, trả lời đúng hoặc cố ý sai bằng chính các nút của trang */
+        holder.__traLoi = function (correct) { draw(); return qc.ctl.auto(!!correct); };
         wrap.appendChild(holder);
       });
       return wrap;
@@ -3314,6 +3330,12 @@ footer.foot{max-width:1440px;margin:0 auto;padding:18px 24px 28px;border-top:1px
         var b = root && root.querySelector('[data-testid="quiz-next"]');
         if (!b || b.hidden) return false;
         b.click(); return true;
+      },
+      /* bản 9.5: các câu "Tự kiểm tra nhanh" của phần đang mở */
+      practiceCount: function () { return document.querySelectorAll('section.panel.on .pq').length; },
+      practiceAnswer: function (k, correct) {
+        var x = document.querySelectorAll('section.panel.on .pq')[k];
+        return x && x.__traLoi ? x.__traLoi(!!correct) : false;
       }
     };
 
@@ -6753,6 +6775,9 @@ window.__ICB_TEST__={
   state:function(){ return Quiz?Quiz.test.state():null; },
   answerCurrent:function(c){ return Quiz?Quiz.test.answerCurrent(c):false; },
   next:function(){ return Quiz?Quiz.test.next():false; },
+  /* bản 9.5: các câu tự kiểm tra nhanh trong bài */
+  practiceCount:function(){ return Quiz?Quiz.test.practiceCount():0; },
+  practiceAnswer:function(k,c){ return Quiz?Quiz.test.practiceAnswer(k,c):false; },
   sims:function(){ return Sims?Sims.list():[]; },
   setSim:function(simId,inputId,value){ return Sims?Sims.set(simId,inputId,value):false; },
   readSim:function(simId,outputId){ return Sims?Sims.read(simId,outputId):null; },
