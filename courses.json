@@ -464,6 +464,49 @@
    "source": "Zheng (chủ biên), Formulation and Analytical Development for Low-Dose Oral Drug Products, Wiley, 2009",
    "updated": "2026-12-29",
    "demo": false
+  },
+  {
+   "id": "uhplc-hien-dai",
+   "title": "Khai thác UHPLC và hệ thống HPLC hiện đại",
+   "file": "uhplc-hien-dai.html",
+   "sect": "Sắc ký lỏng",
+   "rank": "tuyet_ky",
+   "max_thanh": 20,
+   "gates": [
+    {
+     "id": "ai-1",
+     "n": 21
+    },
+    {
+     "id": "ai-2",
+     "n": 21
+    },
+    {
+     "id": "ai-3",
+     "n": 21
+    },
+    {
+     "id": "ai-4",
+     "n": 21
+    },
+    {
+     "id": "ai-5",
+     "n": 20
+    },
+    {
+     "id": "ai-6",
+     "n": 20
+    },
+    {
+     "id": "ai-7",
+     "n": 20
+    }
+   ],
+   "lessons": 12,
+   "questions": 144,
+   "source": "Kromidas S. (chủ biên), The HPLC Expert II: Find and Optimize the Benefits of your HPLC/UHPLC, ấn bản 1, Wiley-VCH, 2017",
+   "updated": "2026-12-29",
+   "demo": false
   }
  ]
 }
